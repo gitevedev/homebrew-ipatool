@@ -2,7 +2,7 @@ class Ipatool < Formula
   desc "MODIFIED version of a Command-line tool that allows searching and downloading app packages (known as ipa files) from the iOS App Store. It fixes the 2042 error."
   homepage "https://github.com/gitevedev/ipatool"
   url "https://github.com/gitevedev/ipatool/releases/download/3.0.0-fix-2042/eve-ipatool-3.0.0.tar.gz"
-  sha256 "aff50233e59e35bf788b137587c43594812289593e3d08029000486cb6312507"
+  sha256 "f811ae953685fdc9ce3ca20707820d69e17229cc16c3b752c921783f24d58ff3"
   license "MIT"
 
   head "https://github.com/gitevedev/ipatool.git", branch: "reauth"
